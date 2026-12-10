@@ -27,8 +27,7 @@ def require_bundle():
     try:
         return load_bundle()
     except FileNotFoundError:
-        st.error(f"`{BUNDLE_PATH.name}` not found. Run `Credit_Risk_Final.ipynb` first and keep the "
-                 "generated files next to `app.py`.")
+        st.error(f"`{BUNDLE_PATH.name}` not found.Ensure the trained model bundle is available next to `app.py`.")
         st.stop()
     except Exception as exc:  # e.g. incompatible scikit-learn / xgboost versions
         st.error(f"The model bundle could not be loaded ({type(exc).__name__}: {exc}). "

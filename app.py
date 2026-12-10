@@ -1,8 +1,14 @@
 """CreditLens: credit risk analytics dashboard.
 
-Run:  streamlit run app.py
-Needs (in this folder): credit_risk_bundle.joblib, credit_features.py, credit_risk_dataset.csv,
-final_metrics.json. The bundle and metrics come from running Credit_Risk_Final.ipynb.
+Run: streamlit run app.py
+
+Requires:
+- credit_risk_bundle.joblib
+- credit_features.py
+- dataset/credit_risk_dataset.csv
+- final_metrics.json
+
+The trained model and metrics are included in the repository.
 """
 import streamlit as st
 

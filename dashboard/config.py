@@ -9,7 +9,7 @@ LOGO_PATH = ROOT / "assets" / "logo.svg"
 
 APP_NAME = "CreditLens"
 
-# Split used in Credit_Risk_Final.ipynb (cell 26). Needed to rebuild the held-out test set.
+# Split used in credit_risk.ipynb (cell 26). Needed to rebuild the held-out test set.
 TEST_SIZE = 0.20
 RANDOM_STATE = 42
 

@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Replace with your own banner/logo: docs/screenshots/banner.png -->
-<img src="docs/screenshots/banner.png" alt="CreditLens banner" width="100%">
+<img src="risk-assessment/assets/logo.svg" alt="CreditLens banner" width="100%">
 
 # 🔍 CreditLens
 

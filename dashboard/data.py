@@ -96,7 +96,7 @@ def require_raw() -> pd.DataFrame:
     try:
         return load_raw_enriched()
     except FileNotFoundError:
-        st.error(f"`{DATA_PATH.name}` was not found. Place it next to `app.py` and reload.")
+        st.error(f"`{DATA_PATH.name}` was not found.Please ensure the dataset exists at dataset/credit_risk_dataset.csv and reload the application.")
         st.stop()
     except Exception as exc:  # corrupt / unreadable CSV
         st.error(f"Could not read `{DATA_PATH.name}`: {exc}")

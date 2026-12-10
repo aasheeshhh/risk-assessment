@@ -1,0 +1,9 @@
+# Versions below match the environment the model bundle was trained/saved in
+# (see bundle["versions"]); newer releases usually work but print version warnings.
+streamlit>=1.50
+plotly>=5.24
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.8.0
+xgboost==3.2.0
+joblib>=1.3

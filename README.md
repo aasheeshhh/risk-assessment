@@ -205,7 +205,10 @@ Place the dataset at:
 dataset/credit_risk_dataset.csv
 ```
 
-The dataset is not included in this repository. Obtain the original dataset separately and ensure it matches the data used during model training.
+The project dataset is included in this repository:
+dataset/credit_risk_dataset.csv
+
+The application loads the dataset directly from this location for data analysis, visualizations, and model evaluation.No separate dataset download is required.
 
 ### 5. Run the application
 
